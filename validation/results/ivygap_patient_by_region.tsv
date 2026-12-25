@@ -1,0 +1,45 @@
+study	tumor_name	surgery	molecular_subtype	LE	IT	CT	CTmvp	CTpan	CTpnz	CThbv
+anatomic	W1-1-2	primary	Classical	3	3	3	3	3	0	0
+anatomic	W11-1-1	primary	Classical, Mesenchymal	2	2	3	3	3	0	0
+anatomic	W2-1-1	primary	Classical, Neural	2	3	3	3	3	0	0
+anatomic	W26-1-1	primary	Neural	0	0	3	0	3	0	0
+anatomic	W31-1-1	primary	Proneural	3	3	3	3	0	0	0
+anatomic	W32-1-1	primary	Proneural	0	0	3	3	3	0	0
+anatomic	W5-1-1	primary	Classical, Neural	2	3	3	3	3	0	0
+anatomic	W55-1-1	primary	Classical	3	3	3	3	0	0	0
+anatomic	W8-1-1	primary	Classical, Mesenchymal	3	3	3	1	3	0	0
+anatomic	W9-1-1	primary	Proneural	1	4	3	3	3	0	0
+cancer_stem_cells	W1-1-2	primary	Classical	0	0	1	0	0	2	1
+cancer_stem_cells	W10-1-1	primary	Proneural	0	0	3	0	0	3	1
+cancer_stem_cells	W11-1-1	primary	Classical, Mesenchymal	0	0	1	0	1	0	0
+cancer_stem_cells	W12-1-1	primary	Classical	0	0	3	0	1	1	0
+cancer_stem_cells	W13-1-1	primary	Mesenchymal	0	0	1	0	0	0	2
+cancer_stem_cells	W16-1-1	primary	Neural, Proneural	0	0	3	1	1	0	1
+cancer_stem_cells	W19-1-1	primary	Proneural	0	0	1	0	0	0	1
+cancer_stem_cells	W2-1-1	primary	Classical, Neural	0	0	1	0	1	0	0
+cancer_stem_cells	W20-2-1	recurrent	Mesenchymal	0	0	5	0	1	0	0
+cancer_stem_cells	W21-1-1	primary	Proneural	0	0	3	0	0	1	0
+cancer_stem_cells	W22-1-1	primary	Classical, Neural	0	0	2	0	1	1	1
+cancer_stem_cells	W22-2-1	recurrent	Neural	0	0	1	0	0	2	0
+cancer_stem_cells	W27-2-1	recurrent	Classical	0	0	4	0	3	0	0
+cancer_stem_cells	W28-1-1	primary	Mesenchymal, Neural	0	0	4	0	0	0	0
+cancer_stem_cells	W29-1-1	primary	Classical, Neural	0	0	3	1	0	3	1
+cancer_stem_cells	W3-1-1	primary	Classical, Mesenchymal	0	0	3	0	1	1	1
+cancer_stem_cells	W31-1-1	primary	Proneural	0	0	3	1	0	0	0
+cancer_stem_cells	W32-1-1	primary	Proneural	0	0	1	0	1	0	0
+cancer_stem_cells	W33-1-1	primary	Classical	0	0	2	0	0	1	2
+cancer_stem_cells	W34-1-1	primary	Classical, Mesenchymal	0	0	4	0	1	1	1
+cancer_stem_cells	W36-1-1	primary	Mesenchymal	0	0	1	0	0	1	0
+cancer_stem_cells	W38-1-1	primary	Proneural	0	0	1	0	0	1	2
+cancer_stem_cells	W39-1-1	primary	Classical	0	0	1	0	0	1	0
+cancer_stem_cells	W4-1-1	primary	Mesenchymal, Neural	0	0	5	0	0	3	0
+cancer_stem_cells	W40-1-1	primary	Neural	0	0	4	0	0	0	1
+cancer_stem_cells	W42-1-1	primary	Neural, Proneural	0	0	4	0	1	1	0
+cancer_stem_cells	W43-1-1	primary	Mesenchymal, Neural	0	0	3	0	0	2	1
+cancer_stem_cells	W48-1-1	primary	Neural	0	0	1	0	0	1	1
+cancer_stem_cells	W53-1-1	primary	Classical	0	0	7	0	1	0	2
+cancer_stem_cells	W54-1-1	primary	Proneural	0	0	3	0	0	1	1
+cancer_stem_cells	W6-1-1	primary	Mesenchymal	0	0	1	0	0	1	1
+cancer_stem_cells	W7-1-1	primary	Mesenchymal	0	0	4	0	1	0	0
+cancer_stem_cells	W8-1-1	primary	Classical, Mesenchymal	0	0	1	0	1	0	0
+cancer_stem_cells	W9-1-1	primary	Proneural	0	0	2	0	1	0	1
